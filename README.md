@@ -29,6 +29,14 @@ A multi-agent interview-preparation app built on **IBM Granite (watsonx.ai)** an
  
 `Python` `IBM Granite` `watsonx.ai` `FastAPI` `Streamlit` `RAG`
  
+### [Water Quality Prediction](https://github.com/zy1sh4n/water-quality-prediction)
+Major project for the VOIS for Tech AI and ML internship: a classifier that predicts whether a water sample is potable from 9 chemical and physical measurements, with an honest evaluation of how far such a model can be trusted.
+- Leakage-safe scikit-learn pipelines (median imputation inside the pipeline), class weighting and 5-fold stratified cross-validation
+- Compared Logistic Regression, Decision Tree and Random Forest; tuned model reached 66.6% hold-out accuracy and 0.66 ROC-AUC against a 61% baseline
+- Documents dataset limitations and states clearly that it must not replace certified lab testing
+ 
+`Python` `scikit-learn` `Pandas` `Jupyter` `joblib`
+ 
 ### [Electricity Bill Predictor and Appliance Optimizer](https://github.com/zy1sh4n/electricity-bill-predictor)
 A machine learning web app, deployed on Streamlit Community Cloud, that estimates appliance-level electricity costs, forecasts next month's consumption and bill, and recommends ways to save.
 - Linear Regression forecasting (trained on simulated 12-month data)
@@ -43,7 +51,7 @@ A machine learning web app, deployed on Streamlit Community Cloud, that estimate
  
 - **AWS Student Builder Group Leader**, Amity University Jharkhand (09/2026 to present): community building, events, workshops and hands-on sessions on AWS, cloud, AI/ML and cybersecurity
 - **Google Student Ambassador**, GSAP'25 and GSAP'26: Top 250 in GSAP'25; leading AI initiatives and Gemini demos on campus
-- **Machine Learning Intern**, VOIS for Tech (Vodafone Foundation) and AICTE (11/2026 to 12/2026)
+- **Machine Learning Intern**, VOIS for Tech (Vodafone Foundation) and AICTE (11/2026 to 12/2026): supervised and unsupervised learning, model evaluation, and ML case studies in healthcare, sports, agriculture and energy
 - **AI and Cloud Intern**, IBM SkillsBuild and AICTE (10/2026 to 11/2026)
 - **Campus Ambassador**, E-Cell IIT Guwahati (Top 14, UDGAM'26) and EDC IIT Delhi, with letters of recommendation from both
  
